@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-08T03:22:35.935752+00:00",
-  "lastUpdatedUnix": 1796700155,
+  "lastUpdated": "2026-12-08T07:25:30.038519+00:00",
+  "lastUpdatedUnix": 1796714730,
   "vix": {
     "value": 23.26,
     "previousClose": 21.67,
-    "dayHigh": 24.71,
-    "dayLow": 21.33,
+    "dayHigh": 0.0,
+    "dayLow": 0.0,
     "fiftyTwoWeekHigh": 40.03,
-    "fiftyTwoWeekLow": 13.38
+    "fiftyTwoWeekLow": 0.0
   },
   "sp500": {
     "value": 7222.54,
