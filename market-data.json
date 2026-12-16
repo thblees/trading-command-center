@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-15T11:12:15.827520+00:00",
-  "lastUpdatedUnix": 1797333135,
+  "lastUpdated": "2026-12-16T04:56:26.539137+00:00",
+  "lastUpdatedUnix": 1797396986,
   "vix": {
-    "value": 24.03,
+    "value": 25.4,
     "previousClose": 24.61,
-    "dayHigh": 24.19,
-    "dayLow": 23.56,
+    "dayHigh": 25.57,
+    "dayLow": 22.82,
     "fiftyTwoWeekHigh": 40.03,
     "fiftyTwoWeekLow": 13.38
   },
   "sp500": {
-    "value": 6984.58,
-    "previousClose": 7066.17,
-    "change": -81.59000000000015,
-    "changePercent": -1.1546566244514376
+    "value": 6893.46,
+    "previousClose": 6984.58,
+    "change": -91.11999999999989,
+    "changePercent": -1.3045881069441525
   }
 }
