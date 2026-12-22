@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-22T03:02:19.332747+00:00",
-  "lastUpdatedUnix": 1797908539,
+  "lastUpdated": "2026-12-22T11:02:05.909013+00:00",
+  "lastUpdatedUnix": 1797937325,
   "vix": {
-    "value": 17.0,
-    "previousClose": 17.39,
-    "dayHigh": 17.94,
-    "dayLow": 16.85,
+    "value": 17.68,
+    "previousClose": 17.0,
+    "dayHigh": 17.81,
+    "dayLow": 17.46,
     "fiftyTwoWeekHigh": 40.03,
     "fiftyTwoWeekLow": 13.38
   },
