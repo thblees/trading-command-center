@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-31T20:47:50.276489+00:00",
-  "lastUpdatedUnix": 1798750070,
+  "lastUpdated": "2027-01-01T01:48:05.914080+00:00",
+  "lastUpdatedUnix": 1798768085,
   "vix": {
-    "value": 17.93,
+    "value": 17.69,
     "previousClose": 16.82,
     "dayHigh": 19.47,
     "dayLow": 17.36,
@@ -10,9 +10,9 @@
     "fiftyTwoWeekLow": 13.8
   },
   "sp500": {
-    "value": 7258.21,
+    "value": 7265.61,
     "previousClose": 7331.44,
-    "change": -73.22999999999956,
-    "changePercent": -0.9988487936885464
+    "change": -65.82999999999993,
+    "changePercent": -0.8979136431587782
   }
 }
